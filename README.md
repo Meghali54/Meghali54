@@ -1,4 +1,5 @@
 # Hi there, I'm Meghali Dutta
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Meghali54&theme=0)](https://git-wrapped.com/profiles/Meghali54)
 
 ### Profile Metrics
 ![Profile Views](https://komarev.com/ghpvc/?username=Meghali54&color=blueviolet)
